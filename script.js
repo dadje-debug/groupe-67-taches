@@ -28,3 +28,8 @@ function ajouterTache() {
 }
 
 boutonAjouter.addEventListener("click", ajouterTache);
+champTache.addEventListener("keydown", function (event) {
+  if (event.key === "Enter") {
+    ajouterTache();
+  }
+});
